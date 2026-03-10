@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: FrinextQR - Scan & Pay for WooCommerce
- * Plugin URI: https://frinext.com/
+ * Plugin URI: https://wordpress.org/plugins/frinextqr
  * Description: Manual UPI Scan & Pay payment gateway for WooCommerce with QR code and payment proof upload.
- * Version: 1.1.5
+ * Version: 1.1.2
  * Author: Frinext
  * Author URI: https://frinext.com/
  * License: GPL v2 or later
@@ -11,7 +11,7 @@
  * Text Domain: frinextqr
  * Domain Path: /languages
  * Requires at least: 5.8
- * Tested up to: 7.2
+ * Tested up to: 6.9
  * Requires PHP: 7.4
  * WC requires at least: 6.0
  * WC tested up to: 8.8
@@ -43,14 +43,14 @@ add_action('wp_enqueue_scripts', function () {
         'frinext-scan-pay',
         plugins_url('assets/payment.css', __FILE__),
         [],
-        '1.1.5'
+        '1.1.2'
     );
 
     wp_register_script(
         'frinext-scan-pay',
         plugins_url('assets/payment.js', __FILE__),
         [],
-        '1.1.5',
+        '1.1.2',
         true
     );
 
@@ -69,7 +69,7 @@ add_action('admin_enqueue_scripts', function () {
             'frinext-scan-pay-admin',
             plugins_url('assets/admin.css', __FILE__),
             [],
-            '1.1.5'
+            '1.1.2'
         );
     }
 });
@@ -263,7 +263,7 @@ add_action('woocommerce_blocks_loaded', function () {
             'frinext-scan-pay-blocks',
             plugins_url('assets/blocks.js', __FILE__),
             ['wc-blocks-registry', 'wp-element', 'wp-i18n'],
-            '1.1.5',
+            '1.1.2',
             true
         );
     });

@@ -1,8 +1,6 @@
 <?php
 use Automattic\WooCommerce\Blocks\Payments\Integrations\AbstractPaymentMethodType;
 
-
-
 if (!defined('ABSPATH'))
     exit;
 

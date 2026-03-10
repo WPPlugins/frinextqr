@@ -42,6 +42,7 @@ if (!defined('ABSPATH')) {
                     <p><strong><?php echo esc_html__('Order:', 'frinextqr'); ?></strong> <?php echo esc_html($order_number); ?></p>
                     <p><strong><?php echo esc_html__('Amount:', 'frinextqr'); ?></strong> <?php echo wp_kses_post(wc_price($amount)); ?></p>
                 </div>
+                <div class="amount"><?php echo wp_kses_post(wc_price($amount)); ?></div>
                 <div class="qr">
                     <img src="<?php echo esc_url($qr_url); ?>" alt="<?php echo esc_attr__('UPI QR', 'frinextqr'); ?>">
                 </div>
