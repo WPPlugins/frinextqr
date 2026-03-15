@@ -1,0 +1,151 @@
+# Copyright (C) 2026 Frinext
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: FrinextQR - Scan & Pay for WooCommerce 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/frinextqr\n"
+"POT-Creation-Date: 2026-02-09 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: Manual\n"
+"X-Domain: frinextqr\n"
+
+#: frinextqr.php:112
+msgid "Enable / Disable"
+msgstr ""
+
+#: frinextqr.php:114
+msgid "Enable Frinext Scan & Pay"
+msgstr ""
+
+#: frinextqr.php:118
+msgid "Title"
+msgstr ""
+
+#: frinextqr.php:120
+msgid "Frinext Scan & Pay"
+msgstr ""
+
+#: frinextqr.php:124
+msgid "Description"
+msgstr ""
+
+#: frinextqr.php:126
+msgid "Scan & Pay via UPI. Manual verification."
+msgstr ""
+
+#: frinextqr.php:130
+msgid "UPI ID"
+msgstr ""
+
+#: frinextqr.php:132
+msgid "Example: user123@paytm or user123@ybl"
+msgstr ""
+
+#: frinextqr.php:140
+msgid "Brand Name"
+msgstr ""
+
+#: frinextqr.php:143
+msgid "Shown on QR payment page"
+msgstr ""
+
+#: frinextqr.php:147
+msgid "Brand Logo URL"
+msgstr ""
+
+#: frinextqr.php:149
+msgid "Paste image URL (PNG/JPG)"
+msgstr ""
+
+#: frinextqr.php:154
+msgid "Pro Version Available"
+msgstr ""
+
+#: frinextqr.php:159
+msgid "Pro Version Features"
+msgstr ""
+
+#: frinextqr.php:163
+msgid "• Automatic payment verification"
+msgstr ""
+
+#: frinextqr.php:164
+msgid "• Instant order confirmation"
+msgstr ""
+
+#: frinextqr.php:165
+msgid "• Reduced manual processing"
+msgstr ""
+
+#: frinextqr.php:169
+msgid "Learn more about Pro version"
+msgstr ""
+
+#: frinextqr.php:196
+msgid "Awaiting manual UPI payment (Frinext)"
+msgstr ""
+
+#: frinextqr.php:239
+msgid "Invalid payment request."
+msgstr ""
+
+#: frinextqr.php:247
+msgid "Invalid order or key."
+msgstr ""
+
+#: frinextqr.php:256
+msgid "Security check failed."
+msgstr ""
+
+#: frinextqr.php:292
+msgid "Payment proof uploaded via Frinext."
+msgstr ""
+
+#: frinextqr.php:369
+msgid "UPI QR"
+msgstr ""
+
+#: frinextqr.php:374
+msgid "Pay to"
+msgstr ""
+
+#: frinextqr.php:377
+msgid "QR expires in"
+msgstr ""
+
+#: frinextqr.php:385
+msgid "Upload Payment Proof"
+msgstr ""
+
+#: frinextqr.php:388
+msgid "Manual verification. Do not close this page before uploading proof."
+msgstr ""
+
+#: frinextqr.php:419
+msgid "Payment proof uploaded"
+msgstr ""
+
+#: frinextqr.php:438
+msgid "Redirecting to your order details…"
+msgstr ""
+
+#: frinextqr.php:454
+msgid "UPI Payment Proof"
+msgstr ""
+
+#: checkout-block.php:33
+msgid "Scan & Pay via UPI (Manual Verification)"
+msgstr ""
+
+#: assets/blocks.js:26
+msgid "Frinext Scan & Pay"
+msgstr ""
+
+#: assets/blocks.js:27
+msgid "Scan & Pay via UPI (Manual Verification)"
+msgstr ""
