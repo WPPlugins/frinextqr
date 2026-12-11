@@ -4,7 +4,7 @@ Tags: woocommerce, upi, payment gateway, qr code, india
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.4
+Stable tag: 1.1.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -149,6 +149,14 @@ No. This plugin does not store or process any sensitive payment information. It 
 4. Admin order payment proof view
 
 == Changelog ==
+
+== Changelog ==
+
+= 1.1.5 =
+* Updated: WordPress 7.2 compatibility information
+* Fixed: Plugin version inconsistency
+* Fixed: Contributor username
+* Updated: Asset version numbers
 
 = 1.1.4 =
 * Updated: Tested up to WordPress 7.2
