@@ -2,9 +2,9 @@
 Contributors: frinexqr
 Tags: woocommerce, upi, payment gateway, qr code, india
 Requires at least: 5.8
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -149,6 +149,10 @@ No. This plugin does not store or process any sensitive payment information. It 
 4. Admin order payment proof view
 
 == Changelog ==
+
+= 1.1.4 =
+* Updated: Tested up to WordPress 7.2
+* Fixed: Contributor username in readme.txt
 
 = 1.1.2 =
 * Improved: Plugin header documentation
